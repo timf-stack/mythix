@@ -1,0 +1,14 @@
+{
+  "name": "Mythix",
+  "short_name": "Mythix",
+  "description": "A mythical monster adventure: explore the island, beat the bosses, evolve your Mythics.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#160a33",
+  "theme_color": "#160a33",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
